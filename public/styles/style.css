@@ -1,0 +1,1265 @@
+
+.car-comments-section {
+    margin-top: 2rem;
+}
+
+.section-title {
+    margin: 0 0 1rem 0;
+    font-size: 1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #f8fafc;
+}
+
+.comment-card {
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.comment-card:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.comment-card-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+}
+
+.comment-author {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: #f8fafc;
+    line-height: 1.2;
+}
+
+.comment-meta {
+    margin-top: 0.25rem;
+    font-size: 0.78rem;
+    color: #94a3b8;
+}
+
+.comment-rental-info {
+    font-size: 0.78rem;
+    color: #94a3b8;
+    text-align: right;
+    line-height: 1.35;
+}
+
+.comment-content {
+    margin: 0;
+    color: #e2e8f0;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.comment-actions {
+    margin-top: 0.8rem;
+    justify-content: flex-end;
+    gap: 1rem;
+    font-size: 0.85rem;
+}
+
+.comment-actions .action-link {
+    padding-bottom: 1px;
+}
+
+
+
+
+
+
+/* ==========================================================================
+   Alza zobrazení
+   ========================================================================== */
+
+/* Hlavní nadpis stránky */
+.page-main-title {
+    color: #ffffff;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Mřížka produktů */
+.alz-products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Karta auta v temném stylu */
+.alz-product-card {
+    background: rgba(255, 255, 255, 0.03); /* Velmi jemné poloprůhledné pozadí */
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Decentní ohraničení */
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 20px;
+    backdrop-filter: blur(5px); /* Efekt matného skla */
+}
+
+/* Efekt při najetí na kartu */
+.alz-product-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(0, 161, 85, 0.4); /* Jemný alza-zelený nádech ohraničení */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Vymezení prostoru pro obrázek */
+.alz-img-wrapper {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+/* Obrázek auta */
+.alz-product-img {
+    max-width: 100%;
+    object-fit: cover;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5)); /* Stín pod autem, pokud je průhledné */
+    transition: transform 0.3s ease;
+}
+
+.alz-product-card:hover .alz-product-img {
+    transform: scale(1.05); /* Jemné zvětšení auta při hoveru */
+}
+
+/* Textový obsah */
+.alz-product-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Kategorie (např. SUV, Malá auta) */
+.alz-category {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #8a99ad; /* Tlumená modrošedá */
+    font-weight: 600;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+/* Název modelu */
+.alz-title {
+    font-size: 18px;
+    margin: 0 0 12px 0;
+    line-height: 1.3;
+}
+
+.alz-title a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.2s;
+}
+
+.alz-title a:hover {
+    color: #00c86b; /* Jasnější zelená pro dark mode */
+}
+
+/* Technické parametry (SPZ) */
+.alz-params {
+    font-size: 13px;
+    color: #babcbf;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.alz-param-label {
+    color: #71777e;
+}
+
+.alz-param-value {
+    font-family: 'Courier New', monospace;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Spodní řádek s cenou a tlačítkem */
+.alz-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 15px;
+}
+
+.alz-price-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.alz-price-label {
+    font-size: 11px;
+    color: #71777e;
+    margin-bottom: 2px;
+}
+
+.alz-price-main {
+    font-size: 22px;
+    font-weight: 800;
+    color: #ff4a5a; /* Výrazná světle červená/růžová pro dark mode, aby svítila */
+}
+
+.alz-price-main .currency {
+    font-size: 14px;
+    font-weight: 500;
+    color: #babcbf;
+    margin-left: 2px;
+}
+
+/* Elegantní zelené tlačítko */
+.alz-buy-btn {
+    background: #00a155;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 161, 85, 0.2);
+}
+
+.alz-buy-btn:hover {
+    background: #00c86b;
+    box-shadow: 0 6px 16px rgba(0, 200, 107, 0.4);
+    transform: scale(1.02);
+}
+
+/* Admin ovládací prvky */
+.alz-admin-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 6px;
+    z-index: 10;
+}
+
+.alz-admin-btn {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.alz-admin-btn:hover {
+    background: rgba(20, 20, 20, 0.8);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+
+
+
+
+
+/* ==========================================================================
+   GLOBÁLNÍ NASTAVENÍ A PROMĚNNÉ
+   ========================================================================== */
+:root {
+    --bg-main: #0f172a;               /* břidlicová tmavá (slate-900) */
+    --bg-card: rgba(30, 41, 59, 0.5); /* slate-800 s průhledností */
+    --border-color: #334155;          /* slate-700 */
+    --text-main: #e2e8f0;             /* slate-200 */
+    --text-muted: #64748b;            /* slate-500 */
+    
+    /* Zelená varianta (Emerald / Auta / Akce) */
+    --primary: #059669;        
+    --primary-hover: #10b981;  
+    
+    /* Modrá varianta (Blue / Knihy / Registrace) */
+    --blue-primary: #2563eb;          /* blue-600 */
+    --blue-hover: #3b82f6;            /* blue-500 */
+}
+
+body {
+    margin: 0;
+}
+
+/* --- GLOBÁLNÍ LAYOUT TĚLA (Z header.php) --- */
+.general-body-layout {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ==========================================================================
+   GENERAL LAYOUT COMPONENTS (Společné pro všechny stránky)
+   ========================================================================== */
+
+/* Hlavní kontejner stránek pro centrované formuláře (Login, Registrace...) */
+.general-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 160px);
+    padding: 2.5rem 1.5rem;
+    box-sizing: border-box;
+}
+
+/* Obal pro klasický roztažený obsah stránek bez vertikálního centrování */
+.general-page-content {
+    min-height: calc(100vh - 170px);
+    padding: 3rem 0;
+    box-sizing: border-box;
+}
+
+.general-container {
+    width: 100%;
+    max-width: 448px; /* Úzká varianta */
+    margin: 0 auto;
+}
+
+.general-container.wide {
+    max-width: 1024px; /* Široká varianta pro tabulky a grid formuláře */
+}
+
+/* Univerzální skleněná karta / box na obsah */
+.general-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 0.75rem;
+    padding: 2rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    box-sizing: border-box;
+}
+
+/* Záhlaví obsahu */
+.general-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Flexibilní záhlaví s tlačítkem Zpět nebo Admin tlačítkem na pravé straně */
+.general-header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+}
+
+.general-header h2, .general-header-flex h2 {
+    font-size: 1.875rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.general-header p, .general-header-flex p {
+    color: var(--text-main);
+    font-style: italic;
+    font-size: 0.875rem;
+    margin: 0;
+    margin-top: 0.25rem;
+}
+
+
+/* ==========================================================================
+   NAVIGACE, HLAVIČKA A PATIČKA WEBŮ
+   ========================================================================== */
+
+/* Hlavní lišta v headeru */
+.general-header-main {
+    background-color: rgba(30, 41, 59, 0.8);
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(8px);
+    padding: 1rem 2rem;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Branding / Logo v hlavičce */
+.brand-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    color: #fff;
+    font-style: italic;
+    margin: 0;
+}
+
+.brand-accent {
+    color: var(--blue-hover);
+}
+
+/* Navigační menu */
+.general-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.general-nav a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.2s;
+}
+
+.general-nav a:hover {
+    color: var(--blue-hover);
+}
+
+/* Akční tlačítka v navigační liště */
+.btn-nav-action {
+    display: inline-flex;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #fff !important;
+    transition: background-color 0.2s, border-color 0.2s;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-nav-action.blue { background-color: var(--blue-primary); border: 1px solid #3b82f6; }
+.btn-nav-action.blue:hover { background-color: var(--blue-hover); }
+
+.btn-nav-action.rose { background-color: #e11d48; border: 1px solid #f43f5e; }
+.btn-nav-action.rose:hover { background-color: #f43f5e; }
+
+.btn-nav-action.slate { background-color: #334155; border: 1px solid #475569; }
+.btn-nav-action.slate:hover { background-color: #475569; }
+
+.nav-link { margin-right: 1.5rem; }
+.nav-link:last-child { margin-right: 0; }
+
+.user-info-tag { color: var(--text-muted); font-size: 0.875rem; }
+.user-name-highlight { color: #fff; font-weight: 600; letter-spacing: 0.05em; }
+
+.nav-link-logout {
+    color: #f87171;
+    text-decoration: none;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.nav-link-logout:hover { color: #fff; }
+
+/* Responzivní chování hlavičky */
+@media (max-width: 768px) {
+    .header-container { flex-direction: column; gap: 1rem; }
+    .general-nav ul { flex-direction: column; gap: 1rem; text-align: center; }
+    .nav-link { display: block; margin-right: 0; margin-bottom: 0.5rem; }
+}
+
+/* Globální spodní patička výukového projektu (Z footer.php) */
+.general-footer-main {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.813rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    margin-top: auto;
+}
+
+
+/* ==========================================================================
+   UNIVERZÁLNÍ FORMULÁŘOVÉ PRVKY
+   ========================================================================== */
+
+/* Responzivní grid pro formuláře */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .form-grid { grid-template-columns: 1fr 1fr; }
+    .full-width { grid-column: span 2; }
+}
+
+.form-group {
+    margin-bottom: 0.5rem;
+}
+
+.form-group label:not(.file-dropzone) {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+.file-input-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+/* Stylování polí (input, select, textarea) */
+.form-group input, 
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(15, 23, 42, 0.5);
+    border: 1px solid #94a3b8; /* slate-400 */
+    border-radius: 0.375rem;
+    padding: 0.5rem 1rem;
+    color: var(--text-main);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Ošetření polí určených pouze pro čtení (ID v databázi) */
+.form-group input[readonly] {
+    background-color: rgba(15, 23, 42, 0.8);
+    border-color: #475569;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.form-group input[readonly]:focus {
+    box-shadow: none;
+    border-color: #475569;
+}
+
+/* Vlastní šipka pro select prvky */
+.form-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+    padding-right: 2.5rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--blue-hover);
+    box-shadow: 0 0 0 1px var(--blue-hover);
+}
+
+/* Barevná ikona kalendáře pro input type="date" */
+.form-group input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.8) sepia(1) hue-rotate(190deg) brightness(1.2);
+    cursor: pointer;
+}
+
+/* Jednoduchý a čistý file input bez rámečku */
+.file-input-simple {
+    background: transparent !important;
+    border: none !important;
+    padding: 0.5rem 0 !important;
+    color: var(--text-muted);
+}
+
+/* Dropzone oblast pro pokročilé nahrávání souborů */
+.file-dropzone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #94a3b8;
+    border-radius: 0.375rem;
+    padding: 1.5rem;
+    background-color: rgba(30, 41, 59, 0.3);
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.file-dropzone:hover {
+    background-color: rgba(30, 41, 59, 0.5);
+    border-color: var(--blue-hover);
+}
+
+.dropzone-title {
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+}
+
+.dropzone-info {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.form-info-text { color: var(--text-muted); font-size: 0.875rem; margin: 0; }
+
+
+/* ==========================================================================
+   TLAČÍTKA A ODKAZY
+   ========================================================================== */
+
+/* Výchozí zelené tlačítko (Primary / Auta) */
+.btn-primary {
+    width: 100%;
+    background: linear-gradient(to right, var(--primary), #065f46);
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.875rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--primary);
+    border-radius: 0.375rem;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, var(--primary-hover), #047857);
+}
+
+/* Modrá variace hlavního tlačítka (Knihy / Registrace / Rezervace) */
+.btn-blue {
+    background: linear-gradient(to right, var(--blue-primary), #1e40af);
+    border-color: var(--blue-primary);
+}
+.btn-blue:hover {
+    background: linear-gradient(to right, var(--blue-hover), #1d4ed8);
+}
+
+/* Odkaz Zpět v záhlavích */
+.back-link {
+    color: #f1f5f9;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+    transition: color 0.2s;
+}
+.back-link:hover { color: #fff; }
+
+
+/* ==========================================================================
+   SPOLEČNÝ SYSTÉM PRO VŠECHNY TABULKY (Základní slíbený soubor)
+   ========================================================================== */
+
+/* Globální kořenový prvek pro tabulky na webu */
+.general-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.938rem;
+    color: var(--text-main);
+}
+
+.general-table th, 
+.general-table td {
+    padding: 0.875rem 1rem;
+    box-sizing: border-box;
+}
+
+/* Obal tabulky, aby netrčela z karty */
+.table-wrapper {
+    padding: 0;
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+/* --- VARIACE A: Svislá tabulka podrobností (Vztah Klíč -> Hodnota) --- */
+.table-detail tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table-detail tr:last-child {
+    border-bottom: none;
+}
+
+.table-detail th {
+    text-align: left;
+    width: 25%;
+    color: var(--text-muted);
+    font-size: 0.813rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    vertical-align: top;
+    padding-top: 1rem;
+}
+
+.table-detail td {
+    width: 75%;
+    vertical-align: middle;
+}
+
+/* --- VARIACE B: Vodorovná přehledová tabulka (Seznam řádků) --- */
+.table-list thead tr {
+    background-color: rgba(51, 65, 85, 0.5); /* slate-700/50 */
+    border-bottom: 2px solid var(--border-color);
+}
+
+.table-list th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    color: #f1f5f9;
+    text-align: left;
+}
+
+.table-list tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s;
+}
+
+.table-list tbody tr:hover {
+    background-color: rgba(51, 65, 85, 0.3); /* slate-700/30 */
+}
+
+/* Pomocné formátování buněk uvnitř jakékoliv tabulky */
+.col-id { color: var(--text-muted); font-size: 0.875rem; width: 60px; }
+.col-mono { font-family: monospace; color: #94a3b8; }
+.col-price { font-weight: 600; color: #cbd5e1; }
+
+
+/* ==========================================================================
+   NOTIFIKACE A SYSTÉMOVÉ HLÁŠKY
+   ========================================================================== */
+.notifications-container {
+    margin-bottom: 2rem;
+}
+
+/* Varianta 1: Jednoduchý notifikační box bez levého ohraničení */
+.notification-box {
+    padding: 1rem 1.25rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 0.938rem;
+    border: 1px solid transparent;
+}
+.notification-box.success { background-color: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.3); color: #34d399; }
+.notification-box.error { background-color: rgba(244, 63, 94, 0.1); border-color: rgba(244, 63, 94, 0.3); color: #f43f5e; }
+.notification-box.notice { background-color: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.3); color: #fbbf24; }
+
+/* Varianta 2: Pokročilý notifikační proužek s výraznou levou linkou (Z header.php) */
+.general-notifications-wrapper {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 2rem 0 2rem;
+    box-sizing: border-box;
+}
+
+.notifications-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.notification-alert {
+    padding: 1rem;
+    border-radius: 0 0.5rem 0.5rem 0;
+    border-left: 4px solid transparent;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+.notification-alert.success { background-color: rgba(6, 78, 59, 0.3); border-left-color: #10b981; color: #34d399; }
+.notification-alert.error { background-color: rgba(136, 19, 55, 0.3); border-left-color: #f43f5e; color: #f87171; }
+.notification-alert.notice { background-color: rgba(120, 53, 4, 0.3); border-left-color: #f59e0b; color: #fbbf24; }
+
+.notification-text {
+    font-weight: 600;
+    font-size: 0.875rem;
+    font-style: italic;
+    margin: 0;
+}
+
+
+/* ==========================================================================
+   SPECIFICKÉ KOMPONENTY PRO AUTA (Třídy pojmenované podle obsahu)
+   ========================================================================== */
+.car-text-id { color: var(--primary-hover); font-weight: 500; margin-left: 0.5rem; }
+.car-highlight-text { color: var(--primary-hover) !important; font-weight: 700; }
+.car-warning-text { font-size: 0.813rem; color: #f59e0b; margin: 0 0 1rem 0; font-style: italic; }
+
+.car-model-cell {
+    font-weight: 500;
+    color: #fff;
+    transition: color 0.2s;
+}
+tr:hover .car-model-cell { color: var(--blue-hover); }
+
+/* Formátování popisu uvnitř tabulky detailu */
+.car-description-text {
+    font-family: inherit;
+    margin: 0;
+    color: #cbd5e1;
+}
+
+/* Náhledová galerie nahraných fotek aut */
+.car-image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    background-color: rgba(15, 23, 42, 0.3);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--border-color);
+}
+
+.car-image-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 120px;
+}
+
+.car-image-box img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 0.375rem;
+    border: 1px solid #475569;
+}
+
+.car-image-box span {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-top: 0.25rem;
+    word-break: break-all;
+    display: -webkit-box;
+    /*-webkit-line-clamp: 1;*/
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Vlastní spodní patička pro web autopůjčovny */
+.car-footer-main {
+    margin-top: auto;
+    border-top: 1px solid var(--border-color);
+    padding: 2rem 0;
+    text-align: center;
+    background-color: #1a1c1e;
+}
+
+.car-footer-text {
+    color: var(--text-main);
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-style: italic;
+    margin: 0;
+}
+
+
+/* ==========================================================================
+   SPECIFICKÉ KOMPONENTY PRO KNIHY A REGISTRACE
+   ========================================================================== */
+.book-title-cell { font-weight: 600; color: #fff; }
+.book-highlight-text { color: var(--blue-hover) !important; font-weight: 700; }
+
+/* Sekce (nadpisy) uvnitř registrace/aut */
+.form-section-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+.form-section-title.emerald { color: #34d399; }
+.form-section-title.blue { color: #60a5fa; }
+
+
+/* ==========================================================================
+   SPECIFICKÉ KOMPONENTY PRO REZERVACE
+   ========================================================================== */
+.rental-info-text { color: var(--text-muted); font-size: 0.875rem; text-align: center; margin: 1rem 0 0 0; }
+.rental-footer-text { color: var(--text-muted); font-size: 0.813rem; text-align: center; margin: 0.5rem 0 0 0; }
+
+/* Tlačítko "Zvolit auto" v tabulce zápůjček */
+.car-select-btn {
+    background-color: var(--blue-primary);
+    color: #fff;
+    border: 1px solid #3b82f6;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s, transform 0.1s;
+}
+.car-select-btn:hover { background-color: var(--blue-hover); }
+.car-select-btn:active { transform: scale(0.98); }
+
+/* Rekapitulace v kroku 3 */
+.rental-recap-list {
+    background-color: rgba(15, 23, 42, 0.4);
+    border: 1px solid var(--border-color);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1.25rem;
+}
+
+.recap-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+    font-size: 0.938rem;
+}
+
+.recap-label { color: var(--text-muted); }
+.recap-value { color: var(--text-main); }
+
+.recap-item.total-price-row {
+    border-bottom: none;
+    padding-top: 1rem;
+    margin-top: 0.25rem;
+    border-top: 2px solid var(--border-color);
+}
+
+.total-price-row .recap-label { font-weight: 700; color: var(--text-main); text-transform: uppercase; font-size: 0.813rem; letter-spacing: 0.05em; }
+.total-price-row .recap-value { font-size: 1.25rem; font-weight: 700; color: var(--primary-hover); }
+
+
+/* ==========================================================================
+   ADMINISTRÁTORSKÉ PRVKY, BADGES A AKČNÍ LINKY V TABULKÁCH
+   ========================================================================== */
+
+/* Červený odznáček pro administrátorské stavy */
+.admin-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 0.375rem;
+    background-color: rgba(248, 113, 113, 0.1);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #f87171;
+    border: 1px solid rgba(248, 113, 113, 0.2);
+    letter-spacing: 0.05em;
+}
+
+/* Rozbalovací box se seznamem rezervací v detailu */
+.admin-details-box {
+    background-color: rgba(30, 41, 59, 0.5);
+    border: 1px solid var(--border-color);
+    border-radius: 0.75rem;
+    margin-top: 1.5rem;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.admin-details-summary {
+    padding: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+    background-color: rgba(15, 23, 42, 0.2);
+}
+.admin-details-summary:hover { background-color: rgba(15, 23, 42, 0.4); }
+
+/* Tlačítko "Přidat auto" v záhlaví seznamu */
+.car-admin-add-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    background-color: var(--blue-primary);
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    border: 1px solid #3b82f6;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s;
+}
+.car-admin-add-btn:hover { background-color: var(--blue-hover); }
+.car-admin-add-btn .admin-badge { background-color: rgba(248, 113, 113, 0.5); color: #fff; border-color: rgba(255, 255, 255, 0.2); }
+
+/* Prázdný stav tabulky */
+.table-empty-info { padding: 2.5rem; text-align: center; color: var(--text-muted); font-style: italic; }
+
+/* Akce v řádcích tabulky (Zarovnání odkazů na pravou stranu) */
+.table-actions-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+}
+
+.table-actions-wrapper.items-center {
+    align-items: center;
+    gap: 1rem;
+}
+
+.action-link {
+    text-decoration: none;
+    transition: color 0.2s;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+}
+.action-link.view { color: var(--blue-hover); border-color: rgba(59, 130, 246, 0.3); }
+.action-link.view:hover { color: #fff; border-color: #fff; }
+.action-link.edit { color: var(--primary-hover); border-color: rgba(16, 185, 129, 0.3); }
+.action-link.edit:hover { color: #fff; border-color: #fff; }
+.action-link.delete { color: #f87171; border-color: rgba(248, 113, 113, 0.3); }
+.action-link.delete:hover { color: #fff; border-color: #fff; }
+.action-link.comment { color: #f8d471; border-color: rgba(248, 212, 113, 0.3); }
+.action-link.comment:hover { color: #fff; border-color: #fff; }
+
+
+/* ==========================================================================
+   POMOCNÉ FORMÁTOVACÍ TŘÍDY (Obecné)
+   ========================================================================== */
+.general-footer { color: var(--text-muted); font-size: 0.875rem; border-top: 1px solid var(--border-color); margin-top: 1rem; padding-top: 1rem; text-align: center; }
+.general-footer a { color: #34d399; text-decoration: none; transition: color 0.2s; }
+.general-footer a:hover { color: #fff; }
+.general-footer a.link-blue { color: #60a5fa; }
+.general-footer a.link-blue:hover { color: #fff; }
+
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+.text-highlight-user { color: #cbd5e1; }
+.required { color: #f43f5e; }
+.hidden { display: none !important; }
+.space-mt { margin-top: 1rem; }
+
+
+/* Karty SHOW */
+
+/* Kontejner pro mřížku - CSS Grid */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 20px 0;
+}
+
+/* Samotná karta auta (Alza styl) */
+.car-shop-card {
+  background-color: #1e293b; /* Tmavé pozadí podle tvého webu */
+  border: 1px solid #334155;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Efekt při najetí myší na kartu */
+.car-shop-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  border-color: #475569;
+}
+
+/* Box pro obrázek s fixním poměrem stran */
+.car-card-image-box {
+  width: 100%;
+  height: 180px;
+  background-color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid #334155;
+}
+
+.car-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Obrázek vyplní prostor bez deformace */
+  transition: transform 0.3s ease;
+}
+
+.car-shop-card:hover .car-card-img {
+  transform: scale(1.05); /* Jemné přiblížení fotky při hoveru */
+}
+
+/* Obsah uvnitř karty */
+.car-card-content {
+  padding: 16px;
+  flex-grow: 1; /* Roztáhne obsah, aby tlačítka dole lícovala */
+}
+
+.car-card-category {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #38bdf8; /* Světle modrá barva kategorie */
+  font-weight: bold;
+}
+
+.car-card-title {
+  font-size: 18px;
+  color: #f8fafc;
+  margin: 6px 0 12px 0;
+  font-weight: 600;
+}
+
+/* Malé specifikace pod nadpisem */
+.car-card-specs {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 12px;
+}
+
+.car-card-description {
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Spodní část karty s cenou a akcí */
+.car-card-footer {
+  padding: 16px;
+  background-color: #0f172a; /* Mírně tmavší spodek */
+  border-top: 1px solid #334155;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.car-card-price-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-label {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.price-value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #f8fafc;
+}
+
+/* Tlačítko k prokliku na detail */
+.car-card-btn {
+  background-color: #2563eb; /* Alza/Modré tlačítko */
+  color: white;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.car-card-btn:hover {
+  background-color: #1d4ed8;
+}
+
+
+/* --- Administrace dropdown --- */
+/* Hlavní kontejner dropdownu */
+.admin-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Stylování tlačítka Administrace */
+.dropdown-btn {
+    background-color: #e2e8f0; 
+    color: #000000;
+    padding: 6px 12px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Obsah dropdownu */
+.dropdown-content {
+    display: none; 
+    position: absolute;
+    background-color: #1e293b; 
+    /* Šířka se automaticky přizpůsobí nejdelšímu textu */
+    width: auto;
+    min-width: 100%; 
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.3);
+    border-radius: 6px;
+    z-index: 999;
+    margin-top: 0;
+    border: 1px solid #334155;
+    padding: 4px 0; /* Jemný prostor nahoře a dole uvnitř menu */
+}
+
+/* Odkazy */
+.dropdown-content a {
+    color: #f8fafc; 
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;       /* Každý odkaz dostane svůj vlastní řádek */
+    white-space: nowrap;  /* Text se nikdy nezalomí doprostřed slova */
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+/* Efekt při najetí myší na položku */
+.dropdown-content a:hover {
+    background-color: #334155;
+}
+
+/* Zobrazení při hoveru */
+.admin-dropdown:hover .dropdown-content {
+    display: block; 
+}
